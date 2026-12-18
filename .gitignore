@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+Sensorless_drive_diagnosis.txt
+cam_output/

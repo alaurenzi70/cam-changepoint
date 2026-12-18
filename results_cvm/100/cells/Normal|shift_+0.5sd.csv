@@ -1,0 +1,2 @@
+n_burn,distribution,change,method,mean_delay,delay_ci95,trunc_delay,P_false_before,P_miss
+100,Normal,shift +0.5sd,cpm-CvM,67.9948024948025,3.9333862716210013,68.65109034267913,0.037,0.001

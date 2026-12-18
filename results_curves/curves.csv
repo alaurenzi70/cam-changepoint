@@ -1,0 +1,853 @@
+method,m,P
+B&R mixture,1,0.0
+B&R mixture,2,0.0
+B&R mixture,3,0.0
+B&R mixture,4,0.0
+B&R mixture,5,0.001
+B&R mixture,6,0.001
+B&R mixture,7,0.001
+B&R mixture,8,0.001
+B&R mixture,9,0.002
+B&R mixture,10,0.003
+B&R mixture,11,0.004
+B&R mixture,12,0.005
+B&R mixture,13,0.005
+B&R mixture,14,0.005
+B&R mixture,15,0.005
+B&R mixture,16,0.005
+B&R mixture,17,0.005
+B&R mixture,18,0.005
+B&R mixture,19,0.006
+B&R mixture,20,0.006
+B&R mixture,21,0.006
+B&R mixture,22,0.006
+B&R mixture,23,0.007
+B&R mixture,24,0.008
+B&R mixture,25,0.008
+B&R mixture,26,0.008
+B&R mixture,27,0.008
+B&R mixture,28,0.009
+B&R mixture,29,0.009
+B&R mixture,31,0.01
+B&R mixture,32,0.011
+B&R mixture,33,0.012
+B&R mixture,34,0.012
+B&R mixture,36,0.012
+B&R mixture,37,0.012
+B&R mixture,39,0.012
+B&R mixture,40,0.012
+B&R mixture,42,0.014
+B&R mixture,44,0.017
+B&R mixture,45,0.017
+B&R mixture,47,0.018
+B&R mixture,49,0.018
+B&R mixture,51,0.018
+B&R mixture,53,0.019
+B&R mixture,55,0.02
+B&R mixture,57,0.02
+B&R mixture,60,0.024
+B&R mixture,62,0.024
+B&R mixture,65,0.025
+B&R mixture,67,0.025
+B&R mixture,70,0.025
+B&R mixture,73,0.028
+B&R mixture,76,0.03
+B&R mixture,79,0.03
+B&R mixture,82,0.033
+B&R mixture,85,0.033
+B&R mixture,88,0.033
+B&R mixture,92,0.038
+B&R mixture,96,0.039
+B&R mixture,99,0.039
+B&R mixture,103,0.041
+B&R mixture,108,0.043
+B&R mixture,112,0.045
+B&R mixture,116,0.047
+B&R mixture,121,0.047
+B&R mixture,126,0.048
+B&R mixture,131,0.05
+B&R mixture,136,0.05
+B&R mixture,142,0.053
+B&R mixture,147,0.054
+B&R mixture,153,0.058
+B&R mixture,159,0.062
+B&R mixture,166,0.067
+B&R mixture,173,0.07
+B&R mixture,179,0.071
+B&R mixture,187,0.075
+B&R mixture,194,0.077
+B&R mixture,202,0.08
+B&R mixture,210,0.086
+B&R mixture,218,0.09
+B&R mixture,227,0.09
+B&R mixture,236,0.093
+B&R mixture,246,0.094
+B&R mixture,256,0.097
+B&R mixture,266,0.103
+B&R mixture,277,0.104
+B&R mixture,288,0.106
+B&R mixture,299,0.114
+B&R mixture,311,0.12
+B&R mixture,324,0.126
+B&R mixture,337,0.13
+B&R mixture,350,0.134
+B&R mixture,364,0.138
+B&R mixture,379,0.141
+B&R mixture,394,0.149
+B&R mixture,410,0.154
+B&R mixture,426,0.161
+B&R mixture,443,0.166
+B&R mixture,461,0.176
+B&R mixture,479,0.179
+B&R mixture,499,0.182
+B&R mixture,519,0.188
+B&R mixture,540,0.191
+B&R mixture,561,0.202
+B&R mixture,584,0.206
+B&R mixture,607,0.212
+B&R mixture,631,0.218
+B&R mixture,657,0.229
+B&R mixture,683,0.236
+B&R mixture,710,0.244
+B&R mixture,739,0.256
+B&R mixture,769,0.268
+B&R mixture,799,0.276
+B&R mixture,831,0.287
+B&R mixture,865,0.296
+B&R mixture,899,0.304
+B&R mixture,936,0.317
+B&R mixture,973,0.326
+B&R mixture,1012,0.333
+B&R mixture,1053,0.344
+B&R mixture,1095,0.351
+B&R mixture,1139,0.362
+B&R mixture,1184,0.375
+B&R mixture,1232,0.386
+B&R mixture,1281,0.394
+B&R mixture,1333,0.401
+B&R mixture,1386,0.407
+B&R mixture,1442,0.424
+B&R mixture,1500,0.439
+B&R mixture,1560,0.45
+B&R mixture,1622,0.459
+B&R mixture,1687,0.47
+B&R mixture,1755,0.484
+B&R mixture,1825,0.504
+B&R mixture,1899,0.517
+B&R mixture,1975,0.527
+B&R mixture,2054,0.547
+B&R mixture,2136,0.563
+B&R mixture,2222,0.577
+B&R mixture,2311,0.592
+B&R mixture,2404,0.605
+B&R mixture,2500,0.619
+cpm-Lepage,1,0.0
+cpm-Lepage,2,0.0
+cpm-Lepage,3,0.0
+cpm-Lepage,4,0.0
+cpm-Lepage,5,0.0
+cpm-Lepage,6,0.0
+cpm-Lepage,7,0.0
+cpm-Lepage,8,0.0
+cpm-Lepage,9,0.0
+cpm-Lepage,10,0.0
+cpm-Lepage,11,0.001
+cpm-Lepage,12,0.001
+cpm-Lepage,13,0.001
+cpm-Lepage,14,0.001
+cpm-Lepage,15,0.001
+cpm-Lepage,16,0.001
+cpm-Lepage,17,0.001
+cpm-Lepage,18,0.001
+cpm-Lepage,19,0.002
+cpm-Lepage,20,0.002
+cpm-Lepage,21,0.002
+cpm-Lepage,22,0.002
+cpm-Lepage,23,0.002
+cpm-Lepage,24,0.002
+cpm-Lepage,25,0.003
+cpm-Lepage,26,0.003
+cpm-Lepage,27,0.003
+cpm-Lepage,28,0.004
+cpm-Lepage,29,0.005
+cpm-Lepage,31,0.006
+cpm-Lepage,32,0.007
+cpm-Lepage,33,0.007
+cpm-Lepage,34,0.007
+cpm-Lepage,36,0.008
+cpm-Lepage,37,0.008
+cpm-Lepage,39,0.009
+cpm-Lepage,40,0.009
+cpm-Lepage,42,0.009
+cpm-Lepage,44,0.01
+cpm-Lepage,45,0.01
+cpm-Lepage,47,0.011
+cpm-Lepage,49,0.015
+cpm-Lepage,51,0.016
+cpm-Lepage,53,0.017
+cpm-Lepage,55,0.018
+cpm-Lepage,57,0.018
+cpm-Lepage,60,0.021
+cpm-Lepage,62,0.021
+cpm-Lepage,65,0.021
+cpm-Lepage,67,0.021
+cpm-Lepage,70,0.022
+cpm-Lepage,73,0.023
+cpm-Lepage,76,0.026
+cpm-Lepage,79,0.027
+cpm-Lepage,82,0.028
+cpm-Lepage,85,0.028
+cpm-Lepage,88,0.028
+cpm-Lepage,92,0.032
+cpm-Lepage,96,0.035
+cpm-Lepage,99,0.035
+cpm-Lepage,103,0.035
+cpm-Lepage,108,0.037
+cpm-Lepage,112,0.038
+cpm-Lepage,116,0.038
+cpm-Lepage,121,0.04
+cpm-Lepage,126,0.042
+cpm-Lepage,131,0.045
+cpm-Lepage,136,0.046
+cpm-Lepage,142,0.048
+cpm-Lepage,147,0.051
+cpm-Lepage,153,0.053
+cpm-Lepage,159,0.056
+cpm-Lepage,166,0.056
+cpm-Lepage,173,0.059
+cpm-Lepage,179,0.061
+cpm-Lepage,187,0.062
+cpm-Lepage,194,0.064
+cpm-Lepage,202,0.067
+cpm-Lepage,210,0.069
+cpm-Lepage,218,0.071
+cpm-Lepage,227,0.079
+cpm-Lepage,236,0.081
+cpm-Lepage,246,0.083
+cpm-Lepage,256,0.091
+cpm-Lepage,266,0.092
+cpm-Lepage,277,0.094
+cpm-Lepage,288,0.096
+cpm-Lepage,299,0.103
+cpm-Lepage,311,0.108
+cpm-Lepage,324,0.114
+cpm-Lepage,337,0.118
+cpm-Lepage,350,0.118
+cpm-Lepage,364,0.124
+cpm-Lepage,379,0.129
+cpm-Lepage,394,0.132
+cpm-Lepage,410,0.136
+cpm-Lepage,426,0.139
+cpm-Lepage,443,0.147
+cpm-Lepage,461,0.153
+cpm-Lepage,479,0.158
+cpm-Lepage,499,0.164
+cpm-Lepage,519,0.167
+cpm-Lepage,540,0.171
+cpm-Lepage,561,0.175
+cpm-Lepage,584,0.182
+cpm-Lepage,607,0.186
+cpm-Lepage,631,0.193
+cpm-Lepage,657,0.198
+cpm-Lepage,683,0.204
+cpm-Lepage,710,0.212
+cpm-Lepage,739,0.22
+cpm-Lepage,769,0.225
+cpm-Lepage,799,0.233
+cpm-Lepage,831,0.239
+cpm-Lepage,865,0.251
+cpm-Lepage,899,0.255
+cpm-Lepage,936,0.268
+cpm-Lepage,973,0.275
+cpm-Lepage,1012,0.282
+cpm-Lepage,1053,0.289
+cpm-Lepage,1095,0.298
+cpm-Lepage,1139,0.308
+cpm-Lepage,1184,0.32
+cpm-Lepage,1232,0.326
+cpm-Lepage,1281,0.338
+cpm-Lepage,1333,0.352
+cpm-Lepage,1386,0.366
+cpm-Lepage,1442,0.373
+cpm-Lepage,1500,0.385
+cpm-Lepage,1560,0.392
+cpm-Lepage,1622,0.402
+cpm-Lepage,1687,0.423
+cpm-Lepage,1755,0.437
+cpm-Lepage,1825,0.442
+cpm-Lepage,1899,0.454
+cpm-Lepage,1975,0.461
+cpm-Lepage,2054,0.481
+cpm-Lepage,2136,0.501
+cpm-Lepage,2222,0.522
+cpm-Lepage,2311,0.548
+cpm-Lepage,2404,0.562
+cpm-Lepage,2500,0.576
+cpm-CvM,1,0.0
+cpm-CvM,2,0.0
+cpm-CvM,3,0.0
+cpm-CvM,4,0.0
+cpm-CvM,5,0.0
+cpm-CvM,6,0.0
+cpm-CvM,7,0.0
+cpm-CvM,8,0.0
+cpm-CvM,9,0.0
+cpm-CvM,10,0.0
+cpm-CvM,11,0.0
+cpm-CvM,12,0.0
+cpm-CvM,13,0.0
+cpm-CvM,14,0.0
+cpm-CvM,15,0.0
+cpm-CvM,16,0.0
+cpm-CvM,17,0.0
+cpm-CvM,18,0.0
+cpm-CvM,19,0.0
+cpm-CvM,20,0.001
+cpm-CvM,21,0.001
+cpm-CvM,22,0.001
+cpm-CvM,23,0.002
+cpm-CvM,24,0.003
+cpm-CvM,25,0.003
+cpm-CvM,26,0.003
+cpm-CvM,27,0.004
+cpm-CvM,28,0.005
+cpm-CvM,29,0.005
+cpm-CvM,31,0.005
+cpm-CvM,32,0.005
+cpm-CvM,33,0.005
+cpm-CvM,34,0.005
+cpm-CvM,36,0.005
+cpm-CvM,37,0.005
+cpm-CvM,39,0.007
+cpm-CvM,40,0.008
+cpm-CvM,42,0.009
+cpm-CvM,44,0.01
+cpm-CvM,45,0.01
+cpm-CvM,47,0.011
+cpm-CvM,49,0.012
+cpm-CvM,51,0.014
+cpm-CvM,53,0.015
+cpm-CvM,55,0.016
+cpm-CvM,57,0.016
+cpm-CvM,60,0.017
+cpm-CvM,62,0.02
+cpm-CvM,65,0.02
+cpm-CvM,67,0.02
+cpm-CvM,70,0.02
+cpm-CvM,73,0.021
+cpm-CvM,76,0.022
+cpm-CvM,79,0.023
+cpm-CvM,82,0.024
+cpm-CvM,85,0.024
+cpm-CvM,88,0.025
+cpm-CvM,92,0.026
+cpm-CvM,96,0.027
+cpm-CvM,99,0.03
+cpm-CvM,103,0.031
+cpm-CvM,108,0.033
+cpm-CvM,112,0.034
+cpm-CvM,116,0.035
+cpm-CvM,121,0.038
+cpm-CvM,126,0.039
+cpm-CvM,131,0.039
+cpm-CvM,136,0.04
+cpm-CvM,142,0.043
+cpm-CvM,147,0.044
+cpm-CvM,153,0.051
+cpm-CvM,159,0.052
+cpm-CvM,166,0.054
+cpm-CvM,173,0.056
+cpm-CvM,179,0.061
+cpm-CvM,187,0.063
+cpm-CvM,194,0.067
+cpm-CvM,202,0.067
+cpm-CvM,210,0.068
+cpm-CvM,218,0.071
+cpm-CvM,227,0.074
+cpm-CvM,236,0.076
+cpm-CvM,246,0.081
+cpm-CvM,256,0.081
+cpm-CvM,266,0.083
+cpm-CvM,277,0.085
+cpm-CvM,288,0.087
+cpm-CvM,299,0.092
+cpm-CvM,311,0.095
+cpm-CvM,324,0.1
+cpm-CvM,337,0.103
+cpm-CvM,350,0.103
+cpm-CvM,364,0.108
+cpm-CvM,379,0.114
+cpm-CvM,394,0.121
+cpm-CvM,410,0.126
+cpm-CvM,426,0.129
+cpm-CvM,443,0.137
+cpm-CvM,461,0.142
+cpm-CvM,479,0.151
+cpm-CvM,499,0.156
+cpm-CvM,519,0.162
+cpm-CvM,540,0.166
+cpm-CvM,561,0.173
+cpm-CvM,584,0.178
+cpm-CvM,607,0.181
+cpm-CvM,631,0.188
+cpm-CvM,657,0.198
+cpm-CvM,683,0.208
+cpm-CvM,710,0.215
+cpm-CvM,739,0.218
+cpm-CvM,769,0.227
+cpm-CvM,799,0.235
+cpm-CvM,831,0.243
+cpm-CvM,865,0.249
+cpm-CvM,899,0.255
+cpm-CvM,936,0.268
+cpm-CvM,973,0.278
+cpm-CvM,1012,0.289
+cpm-CvM,1053,0.3
+cpm-CvM,1095,0.315
+cpm-CvM,1139,0.33
+cpm-CvM,1184,0.343
+cpm-CvM,1232,0.347
+cpm-CvM,1281,0.355
+cpm-CvM,1333,0.368
+cpm-CvM,1386,0.376
+cpm-CvM,1442,0.397
+cpm-CvM,1500,0.411
+cpm-CvM,1560,0.422
+cpm-CvM,1622,0.432
+cpm-CvM,1687,0.448
+cpm-CvM,1755,0.459
+cpm-CvM,1825,0.468
+cpm-CvM,1899,0.48
+cpm-CvM,1975,0.493
+cpm-CvM,2054,0.507
+cpm-CvM,2136,0.52
+cpm-CvM,2222,0.532
+cpm-CvM,2311,0.553
+cpm-CvM,2404,0.566
+cpm-CvM,2500,0.586
+OKC,1,0.001
+OKC,2,0.004
+OKC,3,0.005
+OKC,4,0.006
+OKC,5,0.006
+OKC,6,0.006
+OKC,7,0.006
+OKC,8,0.007
+OKC,9,0.007
+OKC,10,0.009
+OKC,11,0.009
+OKC,12,0.01
+OKC,13,0.011
+OKC,14,0.011
+OKC,15,0.011
+OKC,16,0.012
+OKC,17,0.012
+OKC,18,0.012
+OKC,19,0.012
+OKC,20,0.013
+OKC,21,0.013
+OKC,22,0.013
+OKC,23,0.013
+OKC,24,0.013
+OKC,25,0.014
+OKC,26,0.014
+OKC,27,0.015
+OKC,28,0.015
+OKC,29,0.016
+OKC,31,0.017
+OKC,32,0.017
+OKC,33,0.017
+OKC,34,0.018
+OKC,36,0.02
+OKC,37,0.02
+OKC,39,0.02
+OKC,40,0.022
+OKC,42,0.024
+OKC,44,0.024
+OKC,45,0.024
+OKC,47,0.024
+OKC,49,0.027
+OKC,51,0.03
+OKC,53,0.03
+OKC,55,0.032
+OKC,57,0.032
+OKC,60,0.034
+OKC,62,0.035
+OKC,65,0.036
+OKC,67,0.037
+OKC,70,0.037
+OKC,73,0.039
+OKC,76,0.041
+OKC,79,0.041
+OKC,82,0.041
+OKC,85,0.041
+OKC,88,0.041
+OKC,92,0.043
+OKC,96,0.044
+OKC,99,0.046
+OKC,103,0.046
+OKC,108,0.05
+OKC,112,0.052
+OKC,116,0.053
+OKC,121,0.055
+OKC,126,0.057
+OKC,131,0.059
+OKC,136,0.059
+OKC,142,0.061
+OKC,147,0.061
+OKC,153,0.065
+OKC,159,0.065
+OKC,166,0.066
+OKC,173,0.067
+OKC,179,0.071
+OKC,187,0.073
+OKC,194,0.075
+OKC,202,0.077
+OKC,210,0.077
+OKC,218,0.082
+OKC,227,0.086
+OKC,236,0.087
+OKC,246,0.09
+OKC,256,0.094
+OKC,266,0.095
+OKC,277,0.1
+OKC,288,0.104
+OKC,299,0.11
+OKC,311,0.118
+OKC,324,0.125
+OKC,337,0.131
+OKC,350,0.134
+OKC,364,0.137
+OKC,379,0.143
+OKC,394,0.151
+OKC,410,0.154
+OKC,426,0.158
+OKC,443,0.168
+OKC,461,0.169
+OKC,479,0.176
+OKC,499,0.184
+OKC,519,0.192
+OKC,540,0.195
+OKC,561,0.197
+OKC,584,0.207
+OKC,607,0.216
+OKC,631,0.221
+OKC,657,0.227
+OKC,683,0.237
+OKC,710,0.246
+OKC,739,0.251
+OKC,769,0.254
+OKC,799,0.264
+OKC,831,0.272
+OKC,865,0.275
+OKC,899,0.283
+OKC,936,0.297
+OKC,973,0.304
+OKC,1012,0.314
+OKC,1053,0.322
+OKC,1095,0.33
+OKC,1139,0.337
+OKC,1184,0.349
+OKC,1232,0.357
+OKC,1281,0.362
+OKC,1333,0.373
+OKC,1386,0.382
+OKC,1442,0.396
+OKC,1500,0.406
+OKC,1560,0.418
+OKC,1622,0.43
+OKC,1687,0.437
+OKC,1755,0.451
+OKC,1825,0.459
+OKC,1899,0.472
+OKC,1975,0.486
+OKC,2054,0.506
+OKC,2136,0.518
+OKC,2222,0.529
+OKC,2311,0.555
+OKC,2404,0.571
+OKC,2500,0.587
+CAM-4,1,0.0
+CAM-4,2,0.0
+CAM-4,3,0.0
+CAM-4,4,0.0
+CAM-4,5,0.0
+CAM-4,6,0.0
+CAM-4,7,0.0
+CAM-4,8,0.0
+CAM-4,9,0.0
+CAM-4,10,0.0
+CAM-4,11,0.0
+CAM-4,12,0.0
+CAM-4,13,0.0
+CAM-4,14,0.0
+CAM-4,15,0.0
+CAM-4,16,0.001
+CAM-4,17,0.001
+CAM-4,18,0.001
+CAM-4,19,0.001
+CAM-4,20,0.001
+CAM-4,21,0.001
+CAM-4,22,0.001
+CAM-4,23,0.001
+CAM-4,24,0.002
+CAM-4,25,0.003
+CAM-4,26,0.003
+CAM-4,27,0.003
+CAM-4,28,0.004
+CAM-4,29,0.004
+CAM-4,31,0.004
+CAM-4,32,0.004
+CAM-4,33,0.005
+CAM-4,34,0.005
+CAM-4,36,0.005
+CAM-4,37,0.005
+CAM-4,39,0.007
+CAM-4,40,0.007
+CAM-4,42,0.008
+CAM-4,44,0.012
+CAM-4,45,0.012
+CAM-4,47,0.012
+CAM-4,49,0.013
+CAM-4,51,0.013
+CAM-4,53,0.015
+CAM-4,55,0.017
+CAM-4,57,0.017
+CAM-4,60,0.019
+CAM-4,62,0.021
+CAM-4,65,0.023
+CAM-4,67,0.023
+CAM-4,70,0.024
+CAM-4,73,0.025
+CAM-4,76,0.027
+CAM-4,79,0.03
+CAM-4,82,0.031
+CAM-4,85,0.031
+CAM-4,88,0.032
+CAM-4,92,0.036
+CAM-4,96,0.038
+CAM-4,99,0.039
+CAM-4,103,0.039
+CAM-4,108,0.044
+CAM-4,112,0.046
+CAM-4,116,0.047
+CAM-4,121,0.047
+CAM-4,126,0.05
+CAM-4,131,0.051
+CAM-4,136,0.051
+CAM-4,142,0.054
+CAM-4,147,0.056
+CAM-4,153,0.057
+CAM-4,159,0.061
+CAM-4,166,0.062
+CAM-4,173,0.064
+CAM-4,179,0.065
+CAM-4,187,0.07
+CAM-4,194,0.074
+CAM-4,202,0.08
+CAM-4,210,0.083
+CAM-4,218,0.084
+CAM-4,227,0.084
+CAM-4,236,0.088
+CAM-4,246,0.089
+CAM-4,256,0.092
+CAM-4,266,0.096
+CAM-4,277,0.101
+CAM-4,288,0.106
+CAM-4,299,0.113
+CAM-4,311,0.118
+CAM-4,324,0.127
+CAM-4,337,0.129
+CAM-4,350,0.132
+CAM-4,364,0.14
+CAM-4,379,0.144
+CAM-4,394,0.151
+CAM-4,410,0.156
+CAM-4,426,0.161
+CAM-4,443,0.165
+CAM-4,461,0.175
+CAM-4,479,0.179
+CAM-4,499,0.181
+CAM-4,519,0.187
+CAM-4,540,0.195
+CAM-4,561,0.213
+CAM-4,584,0.215
+CAM-4,607,0.219
+CAM-4,631,0.227
+CAM-4,657,0.238
+CAM-4,683,0.247
+CAM-4,710,0.257
+CAM-4,739,0.27
+CAM-4,769,0.28
+CAM-4,799,0.291
+CAM-4,831,0.297
+CAM-4,865,0.308
+CAM-4,899,0.315
+CAM-4,936,0.327
+CAM-4,973,0.336
+CAM-4,1012,0.342
+CAM-4,1053,0.352
+CAM-4,1095,0.362
+CAM-4,1139,0.375
+CAM-4,1184,0.389
+CAM-4,1232,0.398
+CAM-4,1281,0.404
+CAM-4,1333,0.417
+CAM-4,1386,0.424
+CAM-4,1442,0.438
+CAM-4,1500,0.455
+CAM-4,1560,0.463
+CAM-4,1622,0.476
+CAM-4,1687,0.491
+CAM-4,1755,0.502
+CAM-4,1825,0.526
+CAM-4,1899,0.535
+CAM-4,1975,0.547
+CAM-4,2054,0.565
+CAM-4,2136,0.577
+CAM-4,2222,0.589
+CAM-4,2311,0.599
+CAM-4,2404,0.614
+CAM-4,2500,0.626
+CAM,1,0.0
+CAM,2,0.0
+CAM,3,0.0
+CAM,4,0.0
+CAM,5,0.0
+CAM,6,0.0
+CAM,7,0.0
+CAM,8,0.0
+CAM,9,0.0
+CAM,10,0.0
+CAM,11,0.0
+CAM,12,0.001
+CAM,13,0.001
+CAM,14,0.001
+CAM,15,0.001
+CAM,16,0.001
+CAM,17,0.001
+CAM,18,0.001
+CAM,19,0.001
+CAM,20,0.001
+CAM,21,0.001
+CAM,22,0.001
+CAM,23,0.001
+CAM,24,0.003
+CAM,25,0.003
+CAM,26,0.003
+CAM,27,0.003
+CAM,28,0.004
+CAM,29,0.005
+CAM,31,0.005
+CAM,32,0.005
+CAM,33,0.006
+CAM,34,0.006
+CAM,36,0.006
+CAM,37,0.006
+CAM,39,0.007
+CAM,40,0.007
+CAM,42,0.008
+CAM,44,0.01
+CAM,45,0.01
+CAM,47,0.011
+CAM,49,0.012
+CAM,51,0.012
+CAM,53,0.014
+CAM,55,0.015
+CAM,57,0.016
+CAM,60,0.019
+CAM,62,0.021
+CAM,65,0.022
+CAM,67,0.022
+CAM,70,0.022
+CAM,73,0.026
+CAM,76,0.03
+CAM,79,0.031
+CAM,82,0.032
+CAM,85,0.032
+CAM,88,0.032
+CAM,92,0.035
+CAM,96,0.037
+CAM,99,0.037
+CAM,103,0.038
+CAM,108,0.041
+CAM,112,0.043
+CAM,116,0.044
+CAM,121,0.044
+CAM,126,0.046
+CAM,131,0.047
+CAM,136,0.047
+CAM,142,0.051
+CAM,147,0.051
+CAM,153,0.052
+CAM,159,0.055
+CAM,166,0.058
+CAM,173,0.061
+CAM,179,0.064
+CAM,187,0.066
+CAM,194,0.071
+CAM,202,0.073
+CAM,210,0.079
+CAM,218,0.083
+CAM,227,0.083
+CAM,236,0.088
+CAM,246,0.089
+CAM,256,0.092
+CAM,266,0.097
+CAM,277,0.098
+CAM,288,0.102
+CAM,299,0.109
+CAM,311,0.116
+CAM,324,0.12
+CAM,337,0.122
+CAM,350,0.124
+CAM,364,0.133
+CAM,379,0.14
+CAM,394,0.146
+CAM,410,0.151
+CAM,426,0.158
+CAM,443,0.161
+CAM,461,0.169
+CAM,479,0.172
+CAM,499,0.176
+CAM,519,0.182
+CAM,540,0.189
+CAM,561,0.201
+CAM,584,0.211
+CAM,607,0.216
+CAM,631,0.225
+CAM,657,0.235
+CAM,683,0.239
+CAM,710,0.251
+CAM,739,0.262
+CAM,769,0.272
+CAM,799,0.28
+CAM,831,0.288
+CAM,865,0.298
+CAM,899,0.303
+CAM,936,0.317
+CAM,973,0.327
+CAM,1012,0.336
+CAM,1053,0.343
+CAM,1095,0.354
+CAM,1139,0.362
+CAM,1184,0.374
+CAM,1232,0.38
+CAM,1281,0.389
+CAM,1333,0.398
+CAM,1386,0.408
+CAM,1442,0.425
+CAM,1500,0.437
+CAM,1560,0.447
+CAM,1622,0.459
+CAM,1687,0.475
+CAM,1755,0.488
+CAM,1825,0.506
+CAM,1899,0.52
+CAM,1975,0.532
+CAM,2054,0.544
+CAM,2136,0.56
+CAM,2222,0.575
+CAM,2311,0.593
+CAM,2404,0.607
+CAM,2500,0.617

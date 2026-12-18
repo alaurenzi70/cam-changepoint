@@ -1,0 +1,32 @@
+{
+ "100|Exponential": {
+  "threshold": 7.063592388292104,
+  "realised_ARL": 1601.8673333333334,
+  "target": 1600.7633333333333
+ },
+ "100|Normal": {
+  "threshold": 6.727370957593564,
+  "realised_ARL": 1600.9113333333332,
+  "target": 1600.7633333333333
+ },
+ "200|Exponential": {
+  "threshold": 7.496496565754714,
+  "realised_ARL": 1597.928,
+  "target": 1597.6753333333334
+ },
+ "200|Normal": {
+  "threshold": 7.149760685644272,
+  "realised_ARL": 1598.4886666666666,
+  "target": 1597.6753333333334
+ },
+ "400|Exponential": {
+  "threshold": 7.765920587894412,
+  "realised_ARL": 1617.722,
+  "target": 1617.6253333333334
+ },
+ "400|Normal": {
+  "threshold": 7.50519227261191,
+  "realised_ARL": 1618.498,
+  "target": 1617.6253333333334
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "400": {
+  "worst": {
+   "CAM": 1.77,
+   "CAM-2": 26.39,
+   "BR-mix": 28.77,
+   "CPM-Lepage": 3.62,
+   "CPM-CvM": 10.61,
+   "OKC": 19.59
+  },
+  "geo": {
+   "CAM": 1.2,
+   "CAM-2": 2.14,
+   "BR-mix": 2.48,
+   "CPM-Lepage": 1.62,
+   "CPM-CvM": 2.64,
+   "OKC": 3.84
+  },
+  "wins": {
+   "CAM": 11,
+   "CAM-2": 1,
+   "BR-mix": 2,
+   "CPM-Lepage": 3,
+   "CPM-CvM": 6,
+   "OKC": 1
+  }
+ },
+ "800": {
+  "worst": {
+   "CAM": 1.66,
+   "CAM-2": 27.41,
+   "BR-mix": 29.04,
+   "CPM-Lepage": 3.83,
+   "CPM-CvM": 13.39,
+   "OKC": 14.33
+  },
+  "geo": {
+   "CAM": 1.18,
+   "CAM-2": 2.06,
+   "BR-mix": 2.33,
+   "CPM-Lepage": 1.67,
+   "CPM-CvM": 2.7,
+   "OKC": 2.95
+  },
+  "wins": {
+   "CAM": 11,
+   "CAM-2": 1,
+   "BR-mix": 2,
+   "CPM-Lepage": 3,
+   "CPM-CvM": 7,
+   "OKC": 0
+  }
+ }
+}
