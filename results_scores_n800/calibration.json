@@ -1,0 +1,38 @@
+{
+ "target": 1626.1235,
+ "thr": {
+  "BR-mix-2s|Normal": {
+   "threshold": 154.24535721512365,
+   "realised": 1626.5326666666667
+  },
+  "CAM-2-2s|Normal": {
+   "threshold": 220.36863945268522,
+   "realised": 1626.1913333333334
+  },
+  "BR-mix-2s|Gamma(k=2)": {
+   "threshold": 149.02532492572448,
+   "realised": 1626.1413333333333
+  },
+  "CAM-2-2s|Gamma(k=2)": {
+   "threshold": 215.3335526021595,
+   "realised": 1627.1933333333334
+  },
+  "BR-mix-2s|Exponential": {
+   "threshold": 150.4454188419698,
+   "realised": 1626.9553333333333
+  },
+  "CAM-2-2s|Exponential": {
+   "threshold": 213.37796517075674,
+   "realised": 1627.0266666666666
+  },
+  "BR-mix-2s|Gumbel(max)": {
+   "threshold": 148.25090948969847,
+   "realised": 1626.8826666666666
+  },
+  "CAM-2-2s|Gumbel(max)": {
+   "threshold": 200.76263800385138,
+   "realised": 1626.712
+  }
+ },
+ "v2": true
+}

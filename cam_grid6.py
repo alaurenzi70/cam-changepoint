@@ -219,6 +219,28 @@ class MixturePowerCUSUM:
         return float(self.M.mean())
 
 
+import os as _os
+from scipy import stats as _sstats
+CAM_GAMMA0 = float(_os.environ.get('CAM_GAMMA0', 10.0))
+CAM_DELTA0 = float(_os.environ.get('CAM_DELTA0', 0.01))
+_GQ = (np.arange(400) + 0.5) / 400
+_LGQ, _L1GQ = np.log(_GQ), np.log1p(-_GQ)
+_RCACHE = {}
+
+
+def _return_ok(a_, b_, lam):
+    """True if KL(U || (1-lam) Beta(a,b) + lam) >= CAM_DELTA0 (midpoint rule, 400 nodes); cached on (a,b,lam,delta0)."""
+    key = (round(a_, 3), round(b_, 3), lam, CAM_DELTA0)
+    ok = _RCACHE.get(key)
+    if ok is None:
+        a, b = key[0], key[1]
+        logf = (a - 1.0) * _LGQ + (b - 1.0) * _L1GQ - (math.lgamma(a) + math.lgamma(b) - math.lgamma(a + b))
+        g_ = (1.0 - lam) * np.exp(np.minimum(logf, math.log(1e6))) + lam
+        ok = -float(np.mean(np.log(g_))) >= CAM_DELTA0
+        if len(_RCACHE) < 2_000_000: _RCACHE[key] = ok
+    return ok
+
+
 class CAMCUSUM:
     """
     One-sided CAM component (default: small-p side), two-stage.
@@ -242,7 +264,8 @@ class CAMCUSUM:
         chen_G: int = 80,
     ):
         self.gamma_design = gamma_design
-        self.gamma0 = math.sqrt(gamma_design) if gamma0 is None else gamma0
+        # v2 (18/11/2026): constant switching level (default 10) instead of sqrt(gamma)
+        self.gamma0 = CAM_GAMMA0 if gamma0 is None else gamma0
         self.eps = eps
         self.phase2 = phase2
         self.lam = lam
@@ -281,6 +304,14 @@ class CAMCUSUM:
 
     def _beta_mom(self, p: float) -> float:
         n = self.n_win
+        if n >= self.min_win:
+            m_ = self.win_sum / n; v_ = self.win_sumsq / n - m_ * m_
+            if 1e-9 < v_ < m_ * (1.0 - m_) - 1e-9 and CAM_DELTA0 > 0:
+                # v2 return rule: if the shrunk Beta bet is within KL delta0 of uniform, use the initial bet
+                phi_ = m_ * (1.0 - m_) / v_ - 1.0
+                a_ = min(max(m_ * phi_, self.ab_lo), self.ab_hi); b_ = min(max((1.0 - m_) * phi_, self.ab_lo), self.ab_hi)
+                if not _return_ok(a_, b_, self.lam):
+                    return self._finit(p)
         if n < self.min_win:
             return self._finit(p)   # era return 1.0
         m = self.win_sum / n
